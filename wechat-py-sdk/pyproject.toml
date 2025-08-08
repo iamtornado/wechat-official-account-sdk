@@ -1,0 +1,41 @@
+[project]
+name = "wechat-py-sdk"
+version = "0.1.0"
+description = "A Python SDK for converting Markdown to WeChat Official Account compatible format and publishing drafts"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "WeChat Python SDK Contributors" }
+]
+keywords = ["wechat", "markdown", "publishing", "official-account", "converter"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Communications",
+    "Topic :: Text Processing :: Markup",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.13.4",
+    "cssutils>=2.11.1",
+    "lxml>=6.0.0",
+    "markdown>=3.8.2",
+    "pygments>=2.19.2",
+    "python-frontmatter>=1.1.0",
+    "requests>=2.32.4",
+]
+
+[project.urls]
+Homepage = "https://github.com/your-username/wechat-py-sdk"
+Repository = "https://github.com/your-username/wechat-py-sdk"
+Issues = "https://github.com/your-username/wechat-py-sdk/issues"
+Documentation = "https://github.com/your-username/wechat-py-sdk#readme"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

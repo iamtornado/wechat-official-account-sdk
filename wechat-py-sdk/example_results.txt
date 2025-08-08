@@ -1,0 +1,26 @@
+Running WeChat Python SDK Example
+========================================
+
+Available themes:
+  default: Default - A clean, classic layout ideal for long-form reading.
+  orangeheart: OrangeHeart - A vibrant and elegant theme in warm orange tones.
+  rainbow: Rainbow - A colorful, lively theme with a clean layout.
+  lapis: Lapis - A minimal and refreshing theme in cool blue tones.
+  pie: Pie - Inspired by sspai.com and Misty — modern, sharp, and stylish.
+  maize: Maize - A crisp, light theme with a soft maize palette.
+  purple: Purple - Clean and minimalist, with a subtle purple accent.
+  phycat: phycat - 物理猫-薄荷：a mint-green theme with clear structure and hierarchy.
+
+Converting markdown with 'rainbow' theme...
+Title: Python SDK for WeChat Official Account
+Description: A powerful Python SDK for converting Markdown to WeChat-compatible format
+Cover: https://example.com/cover.jpg
+HTML length: 5947 characters
+Preview HTML generated and saved to preview.html
+
+Testing different themes:
+  default: HTML length 484 characters
+  lapis: HTML length 469 characters
+  purple: HTML length 741 characters
+
+🎉 Example completed successfully!
