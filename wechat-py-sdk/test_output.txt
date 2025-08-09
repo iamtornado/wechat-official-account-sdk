@@ -1,6 +1,0 @@
-Testing WeChat Python SDK...
-✓ Import successful
-✓ Publisher created
-✓ Found 8 themes
-✓ Conversion successful, HTML length: 489
-🎉 All tests passed!
